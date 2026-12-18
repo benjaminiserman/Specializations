@@ -155,7 +155,7 @@ Items: {
 	}
 
 	MythrilThrowingDagger: {
-		DisplayName: Cuchillo arrojadizo de mithril
+		DisplayName: Daga arrojadiza de mithril
 		Tooltip: ""
 	}
 
@@ -180,7 +180,7 @@ Projectiles: {
 	ChlorophyteSpearProjectile.DisplayName: Proyectil de lanza de clorofita
 	CobaltShurikenProjectile.DisplayName: Proyectil de estrellas ninja de cobalto
 	HallowedGrenadeProjectile.DisplayName: Proyectil de granada sagrada
-	MythrilThrowingDaggerProjectile.DisplayName: Proyectil de cuchillo arrojadizo de mithril
+	MythrilThrowingDaggerProjectile.DisplayName: Proyectil de daga arrojadiza de mithril
 	OrichalcumCaltropProjectile.DisplayName: Proyectil de abrojo de oricalco
 	PalladiumThrowingHammerProjectile.DisplayName: Proyectil de martillo arrojadizo de paladio
 	RedLaser.DisplayName: Láser rojo
